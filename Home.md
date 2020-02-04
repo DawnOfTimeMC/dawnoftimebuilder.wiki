@@ -8,3 +8,4 @@ In this home page all the cultures get a dedicated part, just click on the block
 
 <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/wMeKUpR.png)" alt="japaneseblock"> </a>
 
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="blob:https://imgur.com/200982d0-065b-4811-8fd6-1d9d56fb6d8d" alt="frenchblock"> </a>
