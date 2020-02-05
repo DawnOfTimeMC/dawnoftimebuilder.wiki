@@ -8,6 +8,6 @@ Support us on Patreon <a href ="https://www.patreon.com/dawnoftimemod" target="_
 
 Join the community on Discord <a href ="https://discord.gg/CwMYGyP" target="_blank"> <img src="https://i.imgur.com/5pkxVLe.png" alt="Dawn Of Time Discord link" > </a>
 
-Find our news on Twitter <a href ="https://twitter.com/DawnOfTime_team" target="_blank"> <img src="https://i.imgur.com/sQayTQt.png" alt="Dawn Of Time Twitter link"> </a> 
+Find our news on Twitter <a  target="_blank" href ="https://twitter.com/DawnOfTime_team"> <img src="https://i.imgur.com/sQayTQt.png" alt="Dawn Of Time Twitter link"> </a> 
 
 Help us with translations : <a href ="https://crowdin.com/project/dawn-of-time"> Crowdin </a>
