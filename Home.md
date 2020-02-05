@@ -1,6 +1,6 @@
 <blockquote> <p> The DoT wiki is under development so if you don't find the informations you'r looking for, please join us on discord : https://discord.gg/vC4EV6n </p> </blockquote>
 
-## Welcome to the Dawn Of Time wiki !
+<h1> Welcome to the Dawn Of Time wiki ! </h1>
 
 This wiki explains each part of the mod, items, special interactions, mechanics and much more ! You will find an  FAQ at the end of this page
 
