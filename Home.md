@@ -11,3 +11,23 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
 <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/TKRhndg.png" alt="japaneseblock"> </a>
 
 <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Mayan"> <img src="https://i.imgur.com/hwi4LGL.png" alt="mayanblock"> </a>
+
+<hr color="black">
+
+## FAQ
+
+When could we see the mod updated for 1.15 ?
+  - The team is working on a new version for the current state of Minecraft but it will take a nice amount of time. In every case, you will find the advancement of our work on our Discord 
+
+Where could we get silk ? 
+  - Refer to this article x
+
+Will the mod be able to generate structures ?
+  - Sure, it's a thing we want in the close future. We will start by small lone stuctures like temples, ruins, houses, small dungeons, etc..
+
+Is there a place where I could give my help ? 
+  - The main place is Discord, we recruit developers, modelers and builders. We also need people to help us with the translation files
+
+
+
+
