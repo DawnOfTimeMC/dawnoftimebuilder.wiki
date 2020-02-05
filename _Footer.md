@@ -4,7 +4,7 @@
 
 Download the mod <a href ="https://www.curseforge.com/minecraft/mc-mods/dawn-of-time" target="_blank"> <img src="https://i.imgur.com/wy14gZ6.png" alt="Dawn Of Time Curse Forge link to download the mod" > </a> 
 
-Support us on Patreon <a href ="https://www.patreon.com/dawnoftimemod" target="blank"> <img src="https://i.imgur.com/Qcm2ADu.png" alt="Dawn Of Time Patreon link" > </a>
+Support us on Patreon <a href ="https://www.patreon.com/dawnoftimemod" target="_blank"> <img src="https://i.imgur.com/Qcm2ADu.png" alt="Dawn Of Time Patreon link" > </a>
 
 Join the community on Discord <a href ="https://discord.gg/CwMYGyP" target="_blank"> <img src="https://i.imgur.com/5pkxVLe.png" alt="Dawn Of Time Discord link" > </a>
 
