@@ -6,6 +6,6 @@ This wiki explains each part of the mod, items, special interactions, mechanics 
 
 In this home page all the cultures get a dedicated part, just click on the blocks to discover everything related to the culture. At the end of this home page there will be a FAQ !
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/wMeKUpR.png)" alt="japaneseblock"> </a>
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/WoZPrYC.png" alt="frenchblock"> </a>
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Mayan"> <img src="https://i.imgur.com/IlWds8o.png" alt="mayanblock"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/TKRhndg.png" alt="japaneseblock"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/chhNuNY.png" alt="frenchblock"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Mayan"> <img src="https://i.imgur.com/hwi4LGL.png" alt="mayanblock"> </a>
