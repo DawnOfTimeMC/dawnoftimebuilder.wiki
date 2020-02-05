@@ -1,6 +1,6 @@
 <blockquote> <p> The DoT wiki is under development so if you don't find the informations you'r looking for, please join us on discord : https://discord.gg/vC4EV6n </p> </blockquote>
 
-<p align="center"> <img src="https://i.imgur.com/ywM2LZL.png"> <p/>
+<p align="center"> <img src="https://i.imgur.com/ywM2LZL.png" alt="Dawn fo Time wiki logo"> <p/>
 
 <h1 align="center"> Welcome to the Dawn Of Time wiki ! </h1>
 
