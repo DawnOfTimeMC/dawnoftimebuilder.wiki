@@ -9,3 +9,5 @@ Support us on Patreon <a href ="https://www.patreon.com/dawnoftimemod"> <img src
 Join the community on Discord <a href ="https://discord.gg/CwMYGyP"> <img src="https://i.imgur.com/5pkxVLe.png"> </a>
 
 Find our news on Twitter <a href ="https://twitter.com/DawnOfTime_team"> <img src="https://i.imgur.com/sQayTQt.png"> </a> 
+
+Help us with translations : <a href ="https://crowdin.com/project/dawn-of-time"> Crowdin </a> 
