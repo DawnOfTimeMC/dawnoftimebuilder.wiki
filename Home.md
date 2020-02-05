@@ -1,6 +1,8 @@
 <blockquote> <p> The DoT wiki is under development so if you don't find the informations you'r looking for, please join us on discord : https://discord.gg/vC4EV6n </p> </blockquote>
 
-<h1> Welcome to the Dawn Of Time wiki ! </h1>
+<p align="center"> <img src="https://i.imgur.com/ywM2LZL.png"> <p/>
+
+<h1 align="center"> Welcome to the Dawn Of Time wiki ! </h1>
 
 This wiki explains each part of the mod, items, special interactions, mechanics and much more ! You will find an  FAQ at the end of this page
 
@@ -14,7 +16,7 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
 
 <hr color="black">
 
-## FAQ
+<h2 align=center> FAQ </h2>
 
 <strong> When could we see the mod updated for 1.15 ? </strong>
   - <i> The team is working on a new version for the current state of Minecraft but it will take a nice amount of time. In every case, you will find the advancement of our work on our Discord </i>
