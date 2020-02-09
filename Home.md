@@ -8,11 +8,15 @@ This wiki explains each part of the mod, items, special interactions, mechanics 
 
 All the cultures get a dedicated part, just click on the blocks to discover everything related to the culture. 
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/chhNuNY.png" alt="Dawn of Time French minecraft blocks section"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/chhNuNY.png" alt="Dawn of Time wiki French section"> </a>
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/TKRhndg.png" alt="Dawn Of Time Japanese Minecraft blocks section"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/TKRhndg.png" alt="Dawn Of Time wiki Japanese section"> </a>
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Mayan"> <img src="https://i.imgur.com/hwi4LGL.png" alt="Dawn Of Time Mayan Minecraft blocks section"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Mayan"> <img src="https://i.imgur.com/hwi4LGL.png" alt="Dawn Of Time wiki Mayan section"> </a>
+
+<hr color="black">
+
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Builder tips"> <img src="https://i.imgur.com/XwFOSFN.png" alt="Dawn Of Time wiki Builder tips section"> </a>
 
 <hr color="black">
 
