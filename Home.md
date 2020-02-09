@@ -33,7 +33,3 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
 
 <strong> Is there a place where I could give my help or suggest new ideas to the team ? </strong>
   - <i> The main place is Discord, we recruit developers, modelers and builders. We also need people to help us with the translation files </i>
-
-
-
-
