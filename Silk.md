@@ -2,6 +2,9 @@
 
 The silk is the equivalent of wool for the Japanese, so it replaces the wool in every recipes of this culture to give more consistency. This page will explain step by step how to get silk it's a long process so read this guide carefuly to not forget steps
 
+<br>
+<br>
+
 <p align="center"> <strong> - First step - </strong> </p>
 
 <img align="left" src="https://i.imgur.com/H6vQaAP.png" alt="Dawn Of Time wiki mulberry">
@@ -25,6 +28,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <br>
 <br>
+<br>
 
 <p align="center"> <strong> - Third step - </strong> </p>
 
@@ -36,6 +40,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <strong> Tips : </strong> if you empile a few drying tray and right click on the fully grown worms they will pop off in the same time so you will farm easily them
 
 <br>
+<br>
 
 <p align="center"> <strong> - Fourth step - </strong> </p>
 
@@ -44,10 +49,10 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <br>
 <br>
-<br>
 
 ► Put the worms on a trick bundle (by right clicking) so that they can make their cocoons in it. You just have to wait the time they do cocoons, it takes a small amount of time. You can place a stick bundle just underneath a block. To collect them just need to right click on the bundle and they will pop off
 
+<br>
 <br>
 <br>
 <br>
