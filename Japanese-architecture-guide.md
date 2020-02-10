@@ -1,0 +1,1 @@
+<h2> Japanese architecture guide </h2>
