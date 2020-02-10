@@ -26,7 +26,7 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
   - <i> The team is working on a new version for the current state of Minecraft but it will take a nice amount of time. In every case, you will find the advancement of our work on our Discord </i>
 
 <strong> Where could we get silk ? </strong> 
-  - <i> Refer to this article x </i>
+  - <i> Refer to this article <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Silk"> Silk </a> </i>
 
 <strong> Will the mod be able to generate structures ? </strong>
   - <i> Sure, it's a thing we want in the close future. We will start by small lone stuctures like temples, ruins, houses, small dungeons, etc.. </i>
