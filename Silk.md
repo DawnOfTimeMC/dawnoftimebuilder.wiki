@@ -61,4 +61,4 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <br>
 <br>
 
-► Here we go, the very last step. You will need to put 3 silk cocoon in a straight line and you obtain silk !
+► Here we go, the very last step. You will need to put 3 silk cocoons in a straight line and you obtain silk !
