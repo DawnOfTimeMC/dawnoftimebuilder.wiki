@@ -16,7 +16,7 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
 
 <hr color="black">
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Builder tips"> <img src="https://i.imgur.com/XwFOSFN.png" alt="Dawn Of Time wiki Builder tips section"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Builder tips"> <img src="https://i.imgur.com/jtORy26.jpg" alt="Dawn Of Time wiki Builder tips section"> </a>
 
 <hr color="black">
 
