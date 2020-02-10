@@ -2,6 +2,11 @@
 
 Blocks
 Items
+
+<p align="center"> <strong> Crops </strong> </p>
+<p align="center"> <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese-crops"> <img  src="https://i.imgur.com/szEuemJ.jpg" alt="Dawn Of Time wiki rice icon"> </a> </p>
+
+
 Crops
 Armors
 Mobs
