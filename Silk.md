@@ -61,7 +61,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <p align="center"> <strong> - Last step - </strong> </p>
 
 <img align="left" src="https://i.imgur.com/OYSglhY.png" alt="Dawn of Time wiki silk recipe">
-<img align="right" src="https://i.imgur.com/EShXRaa.png" alt="Dawn of Time wiki silk">
+<img align="right" src="https://i.imgur.com/5N6NfSe.png" alt="Dawn of Time wiki silk">
 
 <br>
 <br>
