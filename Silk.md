@@ -46,7 +46,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <br>
 <br>
 
-► Put the worms on a trick bundle (by right clicking) so that they can make their cocoons in it. You just have to wait the time they do cocoons, it take a small amount of time. You can place a stick bundle just underneath a block. To collect them just need to right click on the bundle and they will pop off
+► Put the worms on a trick bundle (by right clicking) so that they can make their cocoons in it. You just have to wait the time they do cocoons, it takes a small amount of time. You can place a stick bundle just underneath a block. To collect them just need to right click on the bundle and they will pop off
 
 <br>
 <br>
