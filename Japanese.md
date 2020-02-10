@@ -8,7 +8,7 @@ Items
 
 
 Crops
-Armors
+Armors and weapons
 Mobs
 
 
