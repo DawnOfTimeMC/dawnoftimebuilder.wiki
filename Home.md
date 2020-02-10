@@ -8,7 +8,7 @@ This wiki explains each part of the mod, items, special interactions, mechanics 
 
 All the cultures get a dedicated part, just click on the blocks to discover everything related to the culture. 
 
-<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/JpR3bnQ.jpg" alt="Dawn of Time wiki French section"> </a>
+<a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/French"> <img src="https://i.imgur.com/Ab4jL0Q.jpg" alt="Dawn of Time wiki French section"> </a>
 
 <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese"> <img src="https://i.imgur.com/JpR3bnQ.jpg" alt="Dawn Of Time wiki Japanese section"> </a>
 
