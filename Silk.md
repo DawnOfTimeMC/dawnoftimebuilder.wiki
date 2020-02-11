@@ -37,7 +37,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 ► Put the silk worms hatchery in a drying tray (in the picture they are just stack on each other) with mulberry leaves and wait the time that they grown. When the leaves disappear this is the moment to collect the worms, you will need to right click on the drying tray to get them
 
-<strong> Tips : </strong> if you empile a few drying tray and right click on the fully grown worms they will pop off in the same time so you will farm easily them
+<strong> Tips : </strong> if you stack on each other a few drying tray and right click on the fully grown worms they will pop off in the same time so you will farm easily them
 
 <br>
 <br>
