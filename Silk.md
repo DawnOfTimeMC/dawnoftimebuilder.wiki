@@ -13,7 +13,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <br>
 
-► When the mulberry is fully grown (like the picture next to the text) you get a small chance that a silkmoth spawn arround it, the chance will be higher at the end of the night and the beginning of the day so stay turned 
+► When the mulberry is fully grown (like the picture next to the text) you get a small chance that a silkmoth spawn arround it, the chance will be higher at the end of the night and the beginning of the day so stay turned because they can only stay alive during one day
 
 <br>
 <br>
@@ -63,7 +63,6 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <img align="left" src="https://i.imgur.com/OYSglhY.png" alt="Dawn of Time wiki silk recipe">
 <img align="right" src="https://i.imgur.com/5N6NfSe.png" alt="Dawn of Time wiki silk">
 
-<br>
 <br>
 
 ► Here we go, the very last step. You will need to put 3 silk cocoons in a straight line and you obtain silk !
