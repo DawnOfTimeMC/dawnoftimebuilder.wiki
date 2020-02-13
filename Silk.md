@@ -55,8 +55,6 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 <br>
 <br>
 <br>
-<br>
-<br>
 
 <p align="center"> <strong> - Last step - </strong> </p>
 
