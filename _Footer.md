@@ -1,6 +1,6 @@
 <blockquote> We are looking for coders, experimented modellers and traductors, so if you have any skills, especially with coding, please join our discord </blockquote>
 
-<h3 align="center"> Find us : </h3>
+<h3 align="center"> Find Dawn of Time : </h3>
 
 Download the mod <a href ="https://www.curseforge.com/minecraft/mc-mods/dawn-of-time"> <img src="https://i.imgur.com/wy14gZ6.png" alt="Dawn Of Time wiki Curse Forge icon" > </a>  
 
