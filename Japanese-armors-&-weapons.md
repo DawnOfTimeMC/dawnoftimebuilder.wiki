@@ -4,18 +4,17 @@
 
 <p align="center"> <strong> O-Yoroi armor : </strong> </p>
 
-<img align="left" src="https://i.imgur.com/cvYzUyA.png" alt="Dawn of Time O yoroi helmet craft"> </p>
-<img align="right" src="https://i.imgur.com/bLhodyD.png" alt="Dawn of Time O yoroi chestplate craft"> </p> 
+<img align="left" src="https://i.imgur.com/cvYzUyA.png" alt="Dawn of Time O yoroi helmet craft">
+<img align="right" src="https://i.imgur.com/bLhodyD.png" alt="Dawn of Time O yoroi chestplate craft">
 
 <br>
 <br>
 <br>
 <br>
 <br>
-<br>
 
-<img align="left" src="https://i.imgur.com/mmDHAbV.png" alt="Dawn of Time O yoroi leggings craft"> </p>
-<img align="right" src="https://i.imgur.com/bLhodyD.png" alt="Dawn of Time O yoroi boots craft"> </p> 
+<img align="left" src="https://i.imgur.com/mmDHAbV.png" alt="Dawn of Time O yoroi leggings craft">
+<img align="right" src="https://i.imgur.com/TDYKCEr.png" alt="Dawn of Time O yoroi boots craft">
 
 
 
