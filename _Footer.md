@@ -10,4 +10,4 @@ Join the community on Discord <a href ="https://discord.gg/CwMYGyP"> <img src="h
 
 Find our news on Twitter <a href ="https://twitter.com/DawnOfTime_team"> <img src="https://i.imgur.com/sQayTQt.png" alt="Dawn Of Time wiki Twitter link"> </a> 
 
-Help us with translations : <a href ="https://crowdin.com/project/dawn-of-time"> Crowdin </a>
+Help us with translations : <a href ="https://crowdin.com/project/dawn-of-time"> <img src="https://i.imgur.com/z8NfQ09.png" alt="Dawn of Time Crowdin link"> </a>
