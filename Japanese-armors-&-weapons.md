@@ -16,13 +16,18 @@
 <img align="left" src="https://i.imgur.com/mmDHAbV.png" alt="Dawn of Time O yoroi leggings craft">
 <img align="right" src="https://i.imgur.com/TDYKCEr.png" alt="Dawn of Time O yoroi boots craft">
 
+<br>
+<br>
+<br>
+<br>
+
+<p align="center"> <i> The black block is a coal block </i> </p>
+
+<hr>
 
 
 
-<br>
-<br>
-<br>
-<br>
+
 <br>
 <br>
 <br>
