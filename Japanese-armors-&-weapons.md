@@ -6,33 +6,40 @@
 
 <img align="left" src="https://i.imgur.com/cvYzUyA.png" alt="Dawn of Time O yoroi helmet craft">
 <img align="right" src="https://i.imgur.com/bLhodyD.png" alt="Dawn of Time O yoroi chestplate craft">
-
 <br>
 <br>
 <br>
 <br>
 <br>
-
 <img align="left" src="https://i.imgur.com/mmDHAbV.png" alt="Dawn of Time O yoroi leggings craft">
 <img align="right" src="https://i.imgur.com/TDYKCEr.png" alt="Dawn of Time O yoroi boots craft">
-
 <br>
 <br>
 <br>
 <br>
-
 <p align="center"> <i> The black block is a coal block </i> </p>
 
 <hr>
 
+<img align="left" src="https://i.imgur.com/nsP2qhm.png" alt="Dawn of Time Raijin armor">
 
+<p align="center"> <strong> Raijin armor : </strong> </p>
 
+<img align="left" src="https://i.imgur.com/UWHbefD.png" alt="Dawn of Time Raijin helmet craft">
+<img align="right" src="https://i.imgur.com/UMIq8Nj.png" alt="Dawn of Time Raijin chestplate craft">
+<br>
+<br>
+<br>
+<br>
+<br>
+<img align="left" src="https://i.imgur.com/govzKFF.png" alt="Dawn of Time Rajin leggings craft">
+<img align="right" src="https://i.imgur.com/GtOliAG.png" alt="Dawn of Time Rajin boots craft">
+<br>
+<br>
+<br>
+<br>
+<br>
+<p align="center"> <i> You will need  </i> </p>
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 <h2 align="center"> Weapons part </h2>
