@@ -41,5 +41,7 @@
 <br>
 <p align="center"> <i> You will need <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Silk"> silk </a> to craft some parts of the armor </i> </p>
 
+<hr>
+
 
 <h2 align="center"> Weapons part </h2>
