@@ -9,7 +9,7 @@ Blocks
 <br>
 
 <p align="center"> <strong> Armors & Weapons </strong> </p>
-<p align="center"> <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese-armors-and-weapons"> <img src="https://i.imgur.com/LTq7IC2.png" alt="Dawn Of Time wiki helmet icon"> </a> </p>
+<p align="center"> <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese-armors-&-weapons"> <img src="https://i.imgur.com/LTq7IC2.png" alt="Dawn Of Time wiki helmet icon"> </a> </p>
 
 <br>
 
