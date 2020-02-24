@@ -4,10 +4,11 @@
 
 <p align="center"> <strong> O-Yoroi armor : </strong> </p>
 
+<p align="left"> <strong> ► O-Yoroi helmet : </strong> </p> 
+<p align="right"> <strong> ► O-Yoroi chestplate : </strong> </p> 
 
-<strong> ► O-Yoroi helmet : </strong> <br>
-<img src="https://i.imgur.com/cvYzUyA.png" alt="Dawn of Time O yoroi craft">
-<p align="right"> <strong> ► O-Yoroi chestplate : </strong> </p> <br>
+<p align="left"> <img src="https://i.imgur.com/cvYzUyA.png" alt="Dawn of Time O yoroi craft"> </p>
+
 <strong> ► O-Yoroi leggings : </strong> <br>
 <strong> ► O-Yoroi boots : </strong> <br>
 
