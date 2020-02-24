@@ -1,4 +1,4 @@
-<h2 align="center"> Japanese armors & weapons </h2>
+<h2 align="center"> Armors part </h2>
 
 <img align="left" src="https://i.imgur.com/XZJhl0H.png" alt="Dawn of Time O-Yoroi armor">
 
@@ -10,3 +10,8 @@
 <p align="right"> <strong> ► O-Yoroi chestplate : </strong> </p> <br>
 <strong> ► O-Yoroi leggings : </strong> <br>
 <strong> ► O-Yoroi boots : </strong> <br>
+
+
+
+
+<h2 align="center"> Weapons part </h2>
