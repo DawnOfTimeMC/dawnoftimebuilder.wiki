@@ -43,5 +43,12 @@
 
 <hr>
 
+<br>
+
+<img align="left" src="https://i.imgur.com/NgagtCr.png" alt="Dawn of Time Japanese light armor armor">
+
+
+
+
 
 <h2 align="center"> Weapons part </h2>
