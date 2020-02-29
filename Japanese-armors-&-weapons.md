@@ -21,7 +21,7 @@
 
 <hr>
 
-<img align="left" src="https://i.imgur.com/nsP2qhm.png" alt="Dawn of Time Raijin armor">
+<img align="left" src="https://i.imgur.com/qozNwgO.png" alt="Dawn of Time Raijin armor">
 
 <p align="center"> <strong> Raijin armor : </strong> </p>
 
