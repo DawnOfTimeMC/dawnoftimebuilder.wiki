@@ -47,7 +47,28 @@
 
 <img align="left" src="https://i.imgur.com/NgagtCr.png" alt="Dawn of Time Japanese light armor armor">
 
+<p align="center"> <strong> Japanese light armor : </strong> </p>
 
+<img align="left" src="https://i.imgur.com/KsUwo11.png" alt="Dawn of Time Japanese light armor helmet craft">
+<img align="left" src="https://i.imgur.com/ZKUiR0y.png" alt="Dawn of Time Japanese light armor chestplate craft">
+<br>
+<br>
+<br>
+<br>
+<br>
+<img align="left" src="https://i.imgur.com/WY8vyPo.png" alt="Dawn of Time Japanese light armor leggings craft">
+<img align="right" src="https://i.imgur.com/IV70XXW.png" alt="Dawn of Time Japanese light armor boots craft">
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+<hr>
 
 
 
