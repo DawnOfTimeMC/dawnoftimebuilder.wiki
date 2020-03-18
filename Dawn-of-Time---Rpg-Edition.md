@@ -3,40 +3,55 @@
 <p style="text-align: center;"><strong>Apple Skin :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/appleskin" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/squeek502">squeek502 </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Baubles :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/baubles" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/azanor13">Azanor13 </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Better Survial Mod :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/better-survival-mod" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/block_vader">block_vader </a>/ Author : <a href="https://www.curseforge.com/members/petryslik">petryslik </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Bountiful :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/bountiful" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/ejektaflex">ejektaflex&nbsp; </a>/ Artist : <a href="https://www.curseforge.com/members/akishirai">AkiShirai </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Comforts :</strong></p>
-<p style="text-align: center;">&nbsp;</p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/comforts"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://discordapp.com/invite/JWgrdwt"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
-<p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/theillusivec4">TheIllusiveC4 </a></p>
-<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/theillusivec4">TheIllusiveC4 
+
+</a></p> <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Coral Reef :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/coralreef" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://discordapp.com/invite/b2NxFcU" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/primetoxinz">primetoxinz </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Craftable Horse Armour &amp; Saddle :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/cha-s" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://twitter.com/EwyBoy" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/sQayTQt.png" alt="" width="26" height="21" /></a></p>
 <p style="text-align: center;"><a href="https://www.patreon.com/EwyBoy" target="_blank" rel="noopener noreferrer"><strong><img src="https://i.imgur.com/Qcm2ADu.png" alt="" width="28" height="28" /></strong></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/ewyboy">EwyBoy </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Dawn of Time Builder :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/dawn-of-time" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Authors : Poulpinou &amp; TheGoldenWorld</p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Familiar Fauna :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/familiar-fauna" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/forstride">Forstride </a>/ Mascot : <a href="https://www.curseforge.com/members/glitchfiendmods">GlitchfiendMods </a></p>
@@ -48,15 +63,17 @@
 <p style="text-align: center;"><strong>Item Blacklist&nbsp; :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/item-blacklist" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/doubledoordev">DoubleDoorDev </a>/ Authors : <a href="https://www.curseforge.com/members/dries007">Dries007 </a>&amp; <a href="https://www.curseforge.com/members/claycorp">Claycorp </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Level up 2 :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/level-up" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://discordapp.com/invite/snMn8U7"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
-<p style="text-align: center;">&nbsp;</p>
 <p style="text-align: center;"><a href="https://www.patreon.com/Beeto" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/Qcm2ADu.png" alt="" width="28" height="28" /></a></p>
-<p style="text-align: center;">&nbsp;</p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/beetoguy">BeetoGuy </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Locks :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/locks" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;">Author : <a href="https://www.curseforge.com/members/melonslise">Melonslise </a></p>
@@ -66,35 +83,45 @@
 <p style="text-align: center;"><a href="https://discord.gg/PyjvvMS" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
 <p style="text-align: center;"><a href="https://twitter.com/paleimitations"><img src="https://i.imgur.com/sQayTQt.png" alt="" width="26" height="21" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/pale_imitations">pale_imitations </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Neat+ :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/neat"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://discordapp.com/invite/SFrYxxD" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
 <p style="text-align: center;"><strong><a href="https://twitter.com/Vazkii"><img src="https://i.imgur.com/sQayTQt.png" alt="" width="26" height="21" /></a><br /></strong></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/vazkii">Vazkii </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
-<p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>No tree punching :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/no-tree-punching" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
-<p style="text-align: center;">&nbsp;</p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/alcatrazescapee">AlcatrazEscapee </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Oops :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/oops" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://www.patreon.com/darkevilmac"><img src="https://i.imgur.com/Qcm2ADu.png" alt="" width="28" height="28" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/darkevilmac">darkevilmac </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Pam's Harvest Craft :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/wy14gZ6.png" alt="https://i.imgur.com/wy14gZ6.png" width="26" height="14" /></a></p>
 <p style="text-align: center;"><a href="https://discord.gg/DJMfsHH" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/5pkxVLe.png" alt="" width="28" height="20" /></a></p>
 <p style="text-align: center;"><a href="https://www.patreon.com/pamsmods" target="_blank" rel="noopener noreferrer"><img src="https://i.imgur.com/Qcm2ADu.png" alt="" width="28" height="28" /></a></p>
 <p style="text-align: center;"><a href="https://twitter.com/matrexsvigil"><img src="https://i.imgur.com/sQayTQt.png" alt="" width="26" height="21" /></a></p>
 <p style="text-align: center;">Owner : <a href="https://www.curseforge.com/members/pamharvestcraft">pamharvestcraft </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Reskillable :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/reskillable"><img src="https://i.imgur.com/wy14gZ6.png" alt="https://i.imgur.com/wy14gZ6.png" width="26" height="14" /></a></p>
 <p style="text-align: center;">Owner :&nbsp;<a href="https://www.curseforge.com/members/lanse505">lanse505 </a>/ Authors : <a href="https://www.curseforge.com/members/pupnewfster">pupnewfster </a>&amp; <a href="https://www.curseforge.com/members/jaredlll08">Jaredlll08 </a>&amp; <a href="https://www.curseforge.com/members/sky_som">Sky_Som </a></p>
+
 <p style="text-align: center;">&nbsp;</p>
+
 <p style="text-align: center;"><strong>Additional Structures :</strong></p>
 <p style="text-align: center;"><a href="https://www.curseforge.com/minecraft/mc-mods/additional-structures"><img src="https://i.imgur.com/wy14gZ6.png" alt="https://i.imgur.com/wy14gZ6.png" width="26" height="14" /></a></p>
 <p style="text-align: center;"><span style="font-size: 12px;">Owner : <a href="https://www.curseforge.com/members/xxrexraptorxx">XxRexRaptorxX </a></span></p>
