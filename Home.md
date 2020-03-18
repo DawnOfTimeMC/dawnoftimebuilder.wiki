@@ -29,7 +29,7 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
   - <i> Refer to the <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Silk"> Silk </a>  article </i>
 
 <strong> Is the mod able to generate structures ? Will the mod could be able to generate structures ? </strong>
-  - <i> Sure, it's a thing we want in the close future. We will start by small lone stuctures like temples, ruins, houses, small dungeons, etc.. </i>
+  - <i> Curently the mod generate nothing, only a few crops in the wild.We would like in the future to generate structures, we will start by small lone stuctures like temples, ruins, houses, small dungeons, etc.. </i>
 
 <strong> Is there a place where I could give my help or suggest new ideas to the team ? </strong>
   - <i> The main place is Discord, we recruit developers, modelers and builders. We also need people to help us with the translation files </i>
