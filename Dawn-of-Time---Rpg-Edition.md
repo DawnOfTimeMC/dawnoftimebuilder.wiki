@@ -7,7 +7,7 @@ Traverse - https://www.curseforge.com/minecraft/mc-mods/traverse-legacy-continue
 Dynamic Trees - https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-traverse-compat <br>
 Serene Seasons - https://www.curseforge.com/minecraft/mc-mods/serene-seasons <br>
 Coral Reefs - https://www.curseforge.com/minecraft/mc-mods/coralreef <br>
-Magic Kingdom of Magic - https://www.curseforge.com/minecraft/mc-mods/magic-kingdoms-mod <br>
+Magic Kingdom - https://www.curseforge.com/minecraft/mc-mods/magic-kingdoms-mod <br>
 
 <hr>
 
