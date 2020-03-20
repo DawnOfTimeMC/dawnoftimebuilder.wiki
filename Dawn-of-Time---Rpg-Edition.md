@@ -82,10 +82,9 @@ AutoRegLib - https://www.curseforge.com/minecraft/mc-mods/autoreglib <br>
 
 <hr>
 
-### Additional Client Side Mods (Add only for ones pleasure) :
+### Additional Mods (Add only for ones pleasure) :
 
-Journey Map - https://www.curseforge.com/minecraft/mc-mods/journeymap <br>
-Optifine - 1.12.2_HD_U_E3 <br>
+Ambient Sounds 3 - https://www.curseforge.com/minecraft/mc-mods/ambientsounds <br>
 
 <hr>
 
