@@ -16,7 +16,6 @@ Magic Kingdom - https://www.curseforge.com/minecraft/mc-mods/magic-kingdoms-mod 
 Spartan Shields - https://www.curseforge.com/minecraft/mc-mods/spartan-shields <br>
 Spartan Weaponry - https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry <br>
 No Tree Punching - https://www.curseforge.com/minecraft/mc-mods/no-tree-punching <br>
-Spartan: Fire and Ice - https://www.curseforge.com/minecraft/mc-mods/spartan-and-fire <br>
 Craftable Horse Armor & Saddle - https://www.curseforge.com/minecraft/mc-mods/cha-s/ <br>
 
 <hr>
