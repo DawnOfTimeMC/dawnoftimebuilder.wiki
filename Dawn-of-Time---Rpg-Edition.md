@@ -87,8 +87,7 @@ AutoRegLib - https://www.curseforge.com/minecraft/mc-mods/autoreglib <br>
 
 ### Additional Client Side Mods (Add only for ones pleasure) :
 
-Xaeros Minimap - https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap <br>
-Xaeros Worldmap - https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map <br>
+Journey Map - https://www.curseforge.com/minecraft/mc-mods/journeymap <br>
 Optifine - 1.12.2_HD_U_E3 <br>
 
 <hr>
