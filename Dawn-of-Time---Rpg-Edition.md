@@ -61,8 +61,6 @@ Compat Skills - https://www.curseforge.com/minecraft/mc-mods/compatskills <br>
 Better survival - https://www.curseforge.com/minecraft/mc-mods/better-survival-mod <br>
 Anvil Patch Lawful - https://www.curseforge.com/minecraft/mc-mods/anvil-patch-lawful <br>
 Campfire - https://www.curseforge.com/minecraft/mc-mods/simple-camp-fire <br>
-Dynamic Surrounding - https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings
- - HUB for DS - https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings-huds <br>
 AppleSkins - https://www.curseforge.com/minecraft/mc-mods/appleskin <br>
 
 <hr>
