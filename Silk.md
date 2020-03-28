@@ -1,6 +1,6 @@
 <h2> Silk <img src="https://i.imgur.com/K6dYWNu.png" alt="Dawn Of Time wiki silk icon"> </h2>
 
-The silk is the equivalent of wool for the Japanese, so it replaces the wool in every recipes of this culture to give more consistency. This page will explain step by step how to get silk it's a long process so read this guide carefuly to not forget steps
+The silk is the equivalent of wool for the Japanese, so it replaces the wool in every recipe of this culture to give more consistency. This page will explain step by step how to get silk it's a long process so read this guide carefully to not forget steps
 
 <br>
 <br>
@@ -9,11 +9,11 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <img align="left" src="https://i.imgur.com/H6vQaAP.png" alt="Dawn Of Time wiki mulberry">
 
-► First you will need to find mulberries, they grown in wild especialy in Taiga or Flowery forest 
+► First you will need to find mulberries, they grown in wild especially in Taiga or Flowery forest 
 
 <br>
 
-► When the mulberry is fully grown (like the picture next to the text) you get a small chance that a silkmoth spawn arround it, the chance will be higher at the end of the night and the beginning of the day so stay turned because they can only stay alive during one day
+► When the mulberry is fully grown (like the picture next to the text) you get a small chance that a silkmoth spawn around it, the chance will be higher at the end of the night and the beginning of the day so stay turned because they can only stay alive during one day
 
 <br>
 <br>
@@ -37,7 +37,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 ► Put the silk worms hatchery in a drying tray (in the picture they are just stack on each other) with mulberry leaves and wait the time that they grown. When the leaves disappear this is the moment to collect the worms, you will need to right click on the drying tray to get them
 
-<strong> Tips : </strong> if you stack on each other a few drying tray and right click on the fully grown worms they will pop off in the same time so you will farm easily them
+<strong> Tips : </strong> If you stack on each other a few drying tray and right click on the fully grown worms they will pop off in the same time so you will farm easily them
 
 <br>
 <br>
