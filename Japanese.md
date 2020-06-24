@@ -1,6 +1,6 @@
 <h2> Japanese culture </h2>
 
-Blocks
+This page is dedicated to the Japanese Culture. The Japanese culture has called the Japanese island archipelago home since founding. Japan's indigenous culture originates primarily from the Yayoi people who settled in Japan between 1000 BCE to 300 CE. Yayoi culture quickly spread to the main island of Honshū, mixing with the native Jōmon culture.
 
 
 <p align="center"> <strong> Items </strong> </p>
@@ -8,12 +8,12 @@ Blocks
 
 <br>
 
-<p align="center"> <strong> Armors & Weapons </strong> </p>
+<p align="center"> <strong> Armors, Weapons, and Tools </strong> </p>
 <p align="center"> <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese-armors-&-weapons"> <img src="https://i.imgur.com/LTq7IC2.png" alt="Dawn Of Time wiki helmet icon"> </a> </p>
 
 <br>
 
-<p align="center"> <strong> Crops </strong> </p>
+<p align="center"> <strong> Food and Drink </strong> </p>
 <p align="middle"> <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Japanese-crops"> <img  src="https://i.imgur.com/szEuemJ.jpg" alt="Dawn Of Time wiki rice icon"> </a> </p>
 
 <br>
