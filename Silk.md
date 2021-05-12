@@ -1,6 +1,6 @@
 <h2> Silk <img src="https://i.imgur.com/K6dYWNu.png" alt="Dawn Of Time wiki silk icon"> </h2>
 
-The silk is the equivalent of wool for the Japanese, so it replaces the wool in every recipe of this culture to give more consistency. This page will explain step by step how to get silk it's a long process so read this guide carefully to not forget steps
+The silk is one of the materials used to make textiles in Japanese culture. In Dawn of Time, it replaces wool in recipes for the culture to give more historical accuracy. This page explains the step by step process on how to get silk. It's can be a long process, so read this guide carefully to not miss any steps.
 
 <br>
 <br>
@@ -9,11 +9,11 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <img align="left" src="https://i.imgur.com/H6vQaAP.png" alt="Dawn Of Time wiki mulberry">
 
-► First you will need to find mulberries, they grown in wild especially in Taiga or Flowery forest 
+► Step One: You will need to find Mulberries. They can be found growing naturally in the Taiga biome or Flowery Forest biome. You can harvest them and take them back to your base to create a Mulberry plantation!
 
 <br>
 
-► When the mulberry is fully grown (like the picture next to the text) you get a small chance that a silkmoth spawn around it, the chance will be higher at the end of the night and the beginning of the day so stay turned because they can only stay alive during one day
+► Step Two: Now that you have harvested some Mulberries and taken them back to you base (hopefully without a death or two), let it grow to full maturity (ex: the picture next to the text). There is a small percent chance that a silk moth will spawn around it. The percent chance of spawning will be higher during the **night** and **early morning**. So bring a sword or your favorite wolf to protect you through the night.
 
 <br>
 <br>
@@ -24,7 +24,7 @@ The silk is the equivalent of wool for the Japanese, so it replaces the wool in 
 
 <img align="right" src="https://i.imgur.com/aIuiP7w.png" alt="Dawn Of Time wiki craft silk worm hatchery">
 
-► The next step will be.. horrible.. You will need to kill the silkmoth to get silkmoth eggs <img src="https://i.imgur.com/i0qbjuD.png" alt="Dawn Of Time wiki silkmoth eggs">, combined in the craft table with two mulberry leaves you will get a silk worm hatchery 
+► Step Three: Without sacrifice there will be no great victory. You must kill the silk moth. This will drop silkmoth eggs <img src="https://i.imgur.com/i0qbjuD.png" alt="Dawn Of Time wiki silkmoth eggs">, Step Four: Combine those eggs in the crafting table with two mulberry leave. You will get a silk worm hatchery.
 
 <br>
 <br>
