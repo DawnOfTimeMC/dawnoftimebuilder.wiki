@@ -54,7 +54,7 @@ The silk is one of the materials used to make textiles in Japanese culture. In D
 
 ► Step Six: You will then put the silk worms on a stick bundle (by right clicking). The silk worms will begin to make their cocoons on it. This will take some time (but not a lot). So while you wait cook some food, smelt some metals, or maybe craft a new pair of boots. To harvest the cocoons, just right click on the stick bundle and they will pop off.
 
-<strong> Tips : </strong> You can place a stick bundle just underneath any block. 
+<strong> Tips : </strong> You can place a stick bundle underneath any block. 
 
 <br>
 <br>
