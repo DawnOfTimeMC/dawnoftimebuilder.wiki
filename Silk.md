@@ -24,7 +24,8 @@ The silk is one of the materials used to make textiles in Japanese culture. In D
 
 <img align="right" src="https://i.imgur.com/aIuiP7w.png" alt="Dawn Of Time wiki craft silk worm hatchery">
 
-► Step Three: Without sacrifice there will be no great victory. You must kill the silk moth. This will drop silkmoth eggs <img src="https://i.imgur.com/i0qbjuD.png" alt="Dawn Of Time wiki silkmoth eggs">, 
+► Step Three: Without sacrifice there will be no great victory. You must kill the silk moth. This will drop silkmoth eggs <img src="https://i.imgur.com/i0qbjuD.png" alt="Dawn Of Time wiki silkmoth eggs">
+
 ► Step Four: Combine those eggs in the crafting table with two mulberry leave. You will get a silk worm hatchery.
 
 <br>
