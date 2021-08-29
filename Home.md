@@ -23,7 +23,7 @@ All the cultures get a dedicated part, just click on the blocks to discover ever
 <h2 align=center> FAQ </h2>
 
 <strong> When could we see the mod updated for a recent Minecraft version ? </strong>
-  - <i> The Team is currently working to update the mod in 1.14 and a nice amount of the work is near to be done and ready to be released. Regarding the 1.15 we still don't know what we will do, first we will focus our efforts in the 1.14. In every case, you will find the advancement of our work on our Discord. </i>
+  - <i> The Team is currently working to update the mod in 1.14 and a nice amount of the work is near to be done and ready to be released. Regarding the 1.15 or newer version we still don't know what we will do, first we will focus our efforts in the 1.14. Our small dev team is working slowly but efficienly, we put a high level of care to each block. In every case, you will find the advancement of our work on our Discord. </i>
 
 <strong> Where could we get silk ? </strong> 
   - <i> Refer to the <a href="https://github.com/Poulpynou/dawnoftimebuilder/wiki/Silk"> Silk </a>  article </i>
